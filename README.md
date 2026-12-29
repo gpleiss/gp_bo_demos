@@ -3,6 +3,7 @@
 Run them on Colab (each notebook has an "Open in Colab" badge), or locally with `pip install botorch ipympl` (and `pyro-ppl` for the model-selection demo).
 
 ## Interactive demos:
+- [discrete_greedy_vs_ucb_demo.ipynb](discrete_greedy_vs_ucb_demo.ipynb) - greedy vs. upper confidence bound (UCB) on a toy discrete problem: choosing among three cookie recipes, with a Beta–Bernoulli surrogate
 - [gp_demo.ipynb](gp_demo.ipynb) - an interactive 1D demo of Gaussian process regression
 - [kernel_demo.ipynb](kernel_demo.ipynb) - an interactive demo for playing around with different kernels (and kernel hyperparameters)
 - [1d_bo_ei_kg_demo.ipynb](1d_bo_ei_kg_demo.ipynb) - an interactive 1D Bayesian optimization loop with expected improvement (EI) or knowledge gradient (KG)
